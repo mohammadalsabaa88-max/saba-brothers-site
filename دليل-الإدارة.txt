@@ -1,0 +1,25 @@
+داخل Supabase (مشروع centre motor (bpaovfdyvsupvhfdeuqo)) - بالترتيب
+0) شغّل database/4-check.sql في SQL Editor. إذا ظهر خطأ "does not exist" فالإعداد لم يُنفّذ: تابع من 1.
+   إذا ظهرت النتائج فلا تعد تشغيل 1-setup.sql.
+1) SQL Editor: شغّل database/1-setup.sql (مرة واحدة).
+2) Authentication > Sign In / Providers: أطفئ Allow new users to sign up و Allow anonymous sign-ins.
+3) Authentication > Users > Add user > Create new user (فعّل Auto Confirm User). استخدم إيميل حسابك في Supabase.
+4) SQL Editor: الصق 2-make-admin.sql واكتب إيميلك مكان YOUR_EMAIL هناك (لا تعدّل الملف). يجب أن يظهر صف واحد.
+5) SQL Editor: شغّل 3-media.sql (يسمح بالفيديو حتى 50 ميغا).
+6) شغّل 4-check.sql: المتوقع admins count = 1، و RLS = true للجداول الثلاثة، وسعة media = 52428800.
+7) Authentication > URL Configuration > Redirect URLs: أضف http://localhost:8000/admin.html
+
+التجربة على جهازك
+ داخل مجلد saba-brothers:  py -m http.server 8000   (على Mac: python3 -m http.server 8000)
+ الموقع: http://localhost:8000     اللوحة: http://localhost:8000/admin.html
+
+اختبار
+ - أضف منتجاً ظاهراً وآخر مخفياً، وارفع صورة وفيديو، وافتح الموقع في نافذة خاصة: يظهر الظاهر فقط.
+ - اضغط "نسيت كلمة المرور" وافتح الرابط على نفس الجهاز، ثم ادخل بالكلمة الجديدة.
+
+لاحقاً: النشر على Netlify
+ 1) اعمل نسخة من المجلد واحذف منها database وملفات txt.
+ 2) اسحبها إلى app.netlify.com/drop وسجّل دخولك ليبقى الموقع.
+ 3) Supabase > Authentication > URL Configuration:
+    Site URL = رابط موقعك ، وأضف في Redirect URLs رابط موقعك متبوعاً بـ /admin.html
+ 4) أعد الاختبار على الرابط المنشور.

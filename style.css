@@ -1,0 +1,53 @@
+:root{--bg:#08090a;--steel:#1b1e22;--alu:#c9ccd1;--amber:#f0a23b}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--alu);font:300 1.05rem/1.8 'IBM Plex Sans Arabic',sans-serif}
+h1,h2,.brand{font-family:'Reem Kufi',sans-serif;color:var(--heading,#fff);line-height:1.35}
+h1{font-size:clamp(2.2rem,5.5vw,4.8rem)}h2{font-size:clamp(1.6rem,3.6vw,3rem);margin-bottom:1rem}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+header{position:fixed;inset:0 0 auto;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:.6rem 5vw;background:color-mix(in srgb,var(--bg) 90%,transparent)}
+.brand{font-size:1.4rem}.brand small{font-size:.8rem;color:var(--amber)}
+nav{display:flex;gap:1.5rem;align-items:center}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+#lang{border:1px solid #555;padding:0 .8rem}#menu{display:none;font-size:1.6rem}
+section{padding:6rem 6vw;scroll-margin-top:3rem}
+#hero,#apps{display:grid;grid-template-columns:1fr 1.2fr;gap:4vw;align-items:center}
+#hero{min-height:100svh;background:radial-gradient(60% 50% at 30% 55%,color-mix(in srgb,var(--amber) 15%,transparent),transparent),linear-gradient(160deg,var(--steel),var(--bg) 70%)}
+#hero p{margin:1.2rem 0 2rem}.studio{background:#fff;border:10px solid #8d9298;border-image:linear-gradient(135deg,#eee,#62676d,#ccd,#44484d) 1;box-shadow:0 40px 90px -30px color-mix(in srgb,var(--amber) 33%,transparent)}
+img,video{display:block;width:100%}
+.btn{display:inline-block;border:1px solid var(--alu);padding:.6rem 1.5rem;margin-top:.5rem}.main{background:var(--amber);border-color:var(--amber);color:#111;font-weight:500}
+#explore{height:600vh;padding:0}.pin{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.8rem;padding:4rem 3vw 1rem;background:radial-gradient(#2a2d32,var(--bg) 75%)}
+#cap{text-align:center;margin:0;font-size:clamp(1.2rem,3vw,2.2rem)}
+.stage{width:min(100%,128svh);aspect-ratio:16/9;overflow:hidden;background:#eee;box-shadow:0 0 90px color-mix(in srgb,var(--amber) 13%,transparent)}
+#zoom{position:relative;height:100%}
+.spot{position:absolute;width:28px;height:28px;margin:-14px;border-radius:50%;border:2px solid var(--amber)!important;background:#111c!important;opacity:0;pointer-events:none;transition:opacity .4s;touch-action:none}
+.spot:after{content:'';position:absolute;inset:8px;border-radius:50%;background:var(--amber)}
+.spot span{position:absolute;bottom:38px;left:50%;translate:-50%;white-space:nowrap;background:#101214ee;color:var(--heading,#fff);padding:.1rem .6rem;font-size:.78rem;line-height:1.5;border-bottom:2px solid var(--amber)}
+.spot span:after{content:'';position:absolute;top:100%;left:50%;height:12px;border-left:1px solid var(--amber)}
+.spot.low span{bottom:auto;top:38px}.spot.low span:after{top:auto;bottom:100%}
+.show .spot,.edit .spot{opacity:1;pointer-events:auto}
+.bar{width:200px;height:2px;background:#333}.bar i{display:block;height:100%;width:0;background:var(--amber)}
+.rows{list-style:none}.rows li{display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;padding:1.6rem 0;border-top:1px solid #33373d}.rows b{font:500 1.4rem 'Reem Kufi';color:var(--heading,#fff)}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{padding:2rem;background:linear-gradient(145deg,var(--steel),var(--bg));border-top:3px solid var(--alu)}.card b{display:block;font:700 1.8rem 'Reem Kufi';color:var(--amber)}
+.shutter{position:relative;aspect-ratio:4/3;border:14px solid #555a61;border-bottom:0;overflow:hidden;background:radial-gradient(color-mix(in srgb,var(--amber) 33%,transparent),#15171a)}
+.shutter i{position:absolute;inset:0;background:repeating-linear-gradient(#d5d8dc 0 6px,#868b91 18px,#33363a 20px);transition:translate 2s}
+.shutter.up i{translate:0 -85%}.shutter span{position:absolute;bottom:0;inset-inline:0;background:#000b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}.grid>*{aspect-ratio:16/9;object-fit:contain;background:#eee}
+#contact{background:var(--steel);text-align:center}#phones{display:flex;flex-wrap:wrap;justify-content:center;gap:2rem;margin-top:2rem}
+@media(max-width:800px){#menu{display:block}nav{display:none;position:absolute;top:100%;inset-inline:0;flex-direction:column;background:var(--bg);padding:1rem}nav.open{display:flex}
+#hero,#apps{grid-template-columns:1fr}#hero{padding-top:5rem}.rows li{grid-template-columns:1fr;gap:.3rem}.spot span{display:none}.pin{padding-inline:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}#explore{height:auto}.pin{position:static;height:auto;padding-block:5rem}}
+.ico{width:1.2em;height:1.2em;vertical-align:-.25em;margin-inline-end:.5rem}
+#social{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin-top:2.5rem}
+#social .btn:hover{color:var(--amber);border-color:var(--amber)}
+.grid>.safety{grid-column:1/-1;aspect-ratio:auto;display:grid;grid-template-columns:1.4fr 1fr;align-items:center;background:var(--steel);border-top:3px solid var(--amber)}
+.safety figcaption{padding:2rem}.safety h3{font:700 1.6rem/1.5 'Reem Kufi';color:var(--heading,#fff)}.safety ul{padding-inline-start:1.2rem;margin-top:1rem}.safety li::marker{color:var(--amber)}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.grid>.safety{grid-template-columns:1fr}.safety figcaption{padding:1.3rem}}
+[hidden]{display:none!important}.logo{display:inline;height:2rem;width:auto;vertical-align:middle;margin-inline-end:.5rem}
+#plist{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}#plist h3{color:var(--heading,#fff);margin-top:.8rem}#plist img{margin-bottom:.5rem}#plist b{font-size:1.1rem}
+[hidden]{display:none!important}
+#explore.player{height:auto;padding:6rem 6vw 2rem}
+.player video{max-height:82svh;background:black}
+#plist video{margin-bottom:.6rem}
+#plist article{min-width:0;overflow-wrap:anywhere;white-space:pre-line}
+.grid>*{min-width:0}
+.btn.main{color:var(--buttonText,#111)}
