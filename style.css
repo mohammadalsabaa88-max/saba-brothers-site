@@ -34,7 +34,7 @@ img,video{display:block;width:100%}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}.grid>*{aspect-ratio:16/9;object-fit:contain;background:#eee}
 #contact{background:var(--steel);text-align:center}#phones{display:flex;flex-wrap:wrap;justify-content:center;gap:2rem;margin-top:2rem}
 @media(max-width:800px){#menu{display:block}nav{display:none;position:absolute;top:100%;inset-inline:0;flex-direction:column;background:var(--bg);padding:1rem}nav.open{display:flex}
-#hero,#apps{grid-template-columns:1fr}#hero{padding-top:5rem}.rows li{grid-template-columns:1fr;gap:.3rem}.spot span{display:none}.pin{padding-inline:0}}
+#hero,#apps{grid-template-columns:1fr}#hero{padding-top:5rem}.rows li{grid-template-columns:1fr;gap:.3rem}.spot span{display:block}.pin{padding-inline:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}#explore{height:auto}.pin{position:static;height:auto;padding-block:5rem}}
 .ico{width:1.2em;height:1.2em;vertical-align:-.25em;margin-inline-end:.5rem}
 #social{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin-top:2.5rem}
