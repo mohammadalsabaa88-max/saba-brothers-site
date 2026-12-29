@@ -10,7 +10,7 @@ const SPOTS=[ // x,y نسبة مئوية من إطار الفيديو
  {x:31.5,y:56,ar:'الملفات',en:'Windings',low:1},
  {x:53,y:56,ar:'جسم المحرك',en:'Motor Housing'},
  {x:79,y:55,ar:'الغطاء الخلفي',en:'End Cover',low:1},
- {x:93,y:53,ar:'كابل التوصيل',en:'Connection Cable'}];
+ {x:93,y:53,ar:'شريط فرام',en:'Connection Cable'}];
 // [التمرير, ثانية الفيديو, التكبير, x, y, عنوان عربي, English]
 const STEPS=[
  [0,0,1,50,50,'محرك سبع إخوان','The Saba Brothers motor'],
